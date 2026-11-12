@@ -1,0 +1,17 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local backups
+backups/
+*_backup*
+*.xlsx~
+~$*.xlsx
+
+# Environment & IDE
+.env
+venv/
+env/
+.vscode/
+.idea/
